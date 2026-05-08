@@ -3,7 +3,7 @@ Contributors: sajbersove
 Tags: firewall, security, waf, protection
 Requires at least: 5.0
 Tested up to: 6.9
-Stable tag: 1.0.9
+Stable tag: 1.1.0
 Requires PHP: 7.4
 License: GPLv2 or later
 
@@ -20,7 +20,7 @@ Key features:
 * Inspection targets — REQUEST_URI, QUERY_STRING, USER_AGENT, REFERER, COOKIE, and POST
 * MU-Plugin loader — runs before regular plugins for earliest protection
 * Rate limiting — optional transient-based IP and subnet banning
-* Login protection — PIN field and honeypot to block brute-force attacks
+* Login protection — PIN field, speed limit and honeypot to block brute-force attacks
 * IP whitelist — CIDR/subnet support for both IPv4 and IPv6
 * IP blacklist — CIDR/subnet support for both IPv4 and IPv6
 * Per-rule toggle — disable individual rules from the admin panel without editing files
@@ -90,3 +90,7 @@ Key features:
 
 = 1.0.9 =
 * Fixed a small bug in log viewer.
+
+= 1.1.0 =
+* Updated security rules.
+* Added a speed limit protection layer to the login page.
